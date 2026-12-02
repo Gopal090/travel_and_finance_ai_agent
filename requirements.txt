@@ -1,0 +1,6 @@
+agno
+groq
+python-dotenv
+ddgs
+yfinance
+sqlalchemy
